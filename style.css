@@ -1,0 +1,30 @@
+@font-face{font-family:NSR;src:url(b.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:NSR;src:url(eb.woff2) format("woff2");font-weight:800;font-display:swap}
+:root{--ink:#15294F;--soft:#44577C;--mark:#FFE15A;--sky:#CFE3FF;--pale:#EAF3FF}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);background:#fff;font:400 1.1875rem/1.75 NSR,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;letter-spacing:-.02em;word-break:keep-all;overflow-wrap:break-word}
+a{color:var(--ink);text-underline-offset:.2em}
+a:focus-visible{outline:3px solid var(--ink);outline-offset:4px;border-radius:4px}
+.in{max-width:64rem;margin:0 auto;padding:0 1.5rem}
+.top{background:var(--sky)}
+.top .in{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding-top:1.25rem;padding-bottom:1.25rem}
+.top svg{width:7.5rem;display:block}
+.hero{background:linear-gradient(var(--sky),var(--pale));padding:3rem 0 5rem;overflow:hidden}
+.hero h1{position:relative;margin:0;font-weight:800;font-size:clamp(2.6rem,8.2vw,5.6rem);line-height:1.28;letter-spacing:-.045em}
+.hero h1 span{position:relative;display:block;width:fit-content}
+.hero h1 b{position:relative;font-weight:800}
+.hl{position:absolute;left:-100vw;right:-.35em;bottom:.1em;height:.62em;width:auto;min-width:calc(100% + 100vw + .35em)}
+.hero p{max-width:32em;margin:1.75rem 0 2rem;font-size:1.3125rem}
+.go{display:inline-block;background:var(--ink);color:#fff;text-decoration:none;font-weight:800;padding:.85rem 1.5rem;border-radius:.6rem}
+main section{padding:4rem 0 0}
+h2{font-size:1.875rem;line-height:1.35;letter-spacing:-.035em;margin:0 0 1rem;font-weight:800}
+p{max-width:38em;margin:0 0 1rem}
+dl{margin:0;max-width:46rem}
+dl div{display:grid;grid-template-columns:11rem 1fr;gap:.25rem 1.5rem;padding:1.1rem 0;border-top:2px solid var(--sky)}
+dt{font-weight:800;font-size:1.3125rem}dd{margin:0}
+.doc{padding-top:3rem}.doc h1{font-size:clamp(2rem,6vw,2.75rem);line-height:1.3;letter-spacing:-.04em;margin:0 0 .5rem;font-weight:800}
+.doc h2{font-size:1.4375rem;margin:2.5rem 0 .6rem}.doc .date{color:var(--soft)}
+.doc ul{max-width:38em;padding-left:1.2em;margin:0 0 1rem}.doc li{margin:.35rem 0}
+footer{margin-top:5rem;background:var(--pale)}
+footer .in{padding-top:2rem;padding-bottom:2.5rem;display:flex;flex-wrap:wrap;gap:.5rem 1.75rem}
+@media(max-width:36rem){dl div{grid-template-columns:1fr}.hero{padding:2rem 0 3.5rem}main section{padding-top:3rem}}
